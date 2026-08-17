@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meist | Aasta ait OÜ</title>
+    <style>
+        :root {
+            --primary: #f39c12;
+            --light: #f9f9f9;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: #333;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { margin: 0; font-size: 1.5rem; }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+        nav a:hover, nav a.active {
+            color: var(--light);
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        /* 2x2 RUUDUSTIKU STIIL */
+        .feedback-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Kaks võrdset veergu (2x2) */
+            gap: 1.5rem;                     /* Vahe kastide vahel */
+            margin-top: 1rem;
+        }
+
+        /* ÜKSIKU TAGASISIDE KASTI STIIL */
+        .review-box { 
+            background-color: #fdfdfd;
+            border-left: 4px solid var(--primary); 
+            padding: 1rem 1.2rem; 
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .review-box blockquote {
+            margin: 0 0 0.5rem 0;
+            font-style: italic;
+            color: #444;
+        }
+        .review-author { 
+            font-weight: bold; 
+            color: #666; 
+            font-size: 0.9rem;
+        }
+
+        /* Mobiilivaate kohandus: nutitelefonis lähevad kastid üksteise alla */
+        @media (max-width: 600px) {
+            .feedback-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--primary);
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><a href="index.html" style="color: white; text-decoration: none;">AASTA AIT</a></h1>
+        <nav>
+            <a href="index.html">Avaleht</a>
+			<a href="tooted.html">Tooted</a>
+            <a href="meist.html" class="active">Meist</a>
+            <a href="blogi.html">Blogi</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Meie Lugu</h2>
+            <p>Tere tulemast meie mesila kodulehele! Oleme peremesila, kes on tegelenud mesindusega juba üle kahe põlvkonna. Meie tarud asuvad puhastes Eesti metsades ja rabades, eemal suurest maanteemürast ja tööstusest.</p>
+            <p>Meie eesmärk on pakkuda alati võimalikult puhast, töötlemata ja naturaalset mett ning teisi mesindustooteid otse loodusest sinu lauale.</p>
+        </section>
+
+        <!-- TAGASISIDE SEKTSIOON 2x2 KASTIDEGA -->
+        <section class="card">
+            <h2>Klientide tagasiside</h2>
+            
+            <div class="feedback-grid">
+                <div class="review-box">
+                    <blockquote>"Selle aasta mesi on suurepärane!"</blockquote>
+                    <div class="review-author">– Triin</div>
+                </div>
+
+                <div class="review-box">
+                    <blockquote>"Mesi on imeilusas pakendis. Kingituseks ideaalne!"</blockquote>
+                    <div class="review-author">– Hendrik</div>
+                </div>
+
+                <div class="review-box">
+                    <blockquote>"Suurepärane!"</blockquote>
+                    <div class="review-author">– Marta</div>
+                </div>
+
+                <div class="review-box">
+                    <blockquote>"Üle prahi!"</blockquote>
+                    <div class="review-author">– Mart</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aasta ait &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
