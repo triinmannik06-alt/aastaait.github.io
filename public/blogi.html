@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogi | Aasta ait OÜ</title>
+    <style>
+        :root {
+            --primary: #f39c12;
+            --light: #f9f9f9;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: var(--light); color: #333; }
+        header { background-color: var(--primary); color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { margin: 0; font-size: 1.5rem; }
+        nav a { color: white; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+        nav a:hover, nav a.active { color: var(--light); }
+        
+        /* Samad laiused nagu avalehel */
+        .container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+        
+        /* Blogipostituse kaardi stiilid */
+        .post { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+        .post-meta { font-size: 0.85rem; color: #777; margin-bottom: 1rem; }
+        .read-more { color: var(--primary); text-decoration: none; font-weight: bold; }
+        
+        footer { text-align: center; padding: 1.5rem; background: var(--primary); color: white; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><a href="index.html" style="color: white; text-decoration: none;">AASTA AIT</a></h1>
+        <nav>
+            <a href="index.html">Avaleht</a>
+			<a href="tooted.html">Tooted</a>
+            <a href="meist.html">Meist</a>
+            <a href="blogi.html" class="active">Blogi</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Mesiniku Päevik & Nõuanded</h2>
+
+        <article class="post">
+            <h3>Kuidas mee kristalliseerumist mõista ja mida sellega teha?</h3>
+            <div class="post-meta">Postitatud: 12. mai 2026 | Autor: Peeter (Mesinik)</div>
+            <p>Paljud kliendid küsivad, miks mesi aja jooksul tahkeks muutub. See on täiesti loomulik protsess! Puhas ja kuumutamata mesi kristalliseerub varem või hiljem...</p>
+            <a href="#" class="read-more">Loe edasi &rarr;</a>
+        </article>
+
+        <article class="post">
+            <h3>Kevadine ülevaatus tarudes: mesilaspere ärkamine</h3>
+            <div class="post-meta">Postitatud: 2. aprill 2026 | Autor: Peeter (Mesinik)</div>
+            <p>Kevade esimeste soojade päikesekiirtega algab mesilas vilgas tegevus. Kontrollisime tarude seisukorda ja vaatasime, kuidas mesilased talve üle elasid...</p>
+            <a href="#" class="read-more">Loe edasi &rarr;</a>
+        </article>
+    </main>
+
+    <footer>
+        <p>Aasta ait &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Aasta ait </title>
+    <style>
+        :root {
+            --primary: #f39c12;
+            --light: #f9f9f9;
+        }
+        body { 
+    font-family: 'Segoe UI', sans-serif; 
+    margin: 0; 
+    color: #333; 
+    /* Pildi seaded: */
+    background-image: url('mesimuster.jpg'); /* Pildi failinimi */
+    background-size: cover;            /* Katab kogu ekraani */
+    background-position: center;       /* Paneb pildi keskele */
+    background-attachment: fixed;     /* Pilt pysib kerimisel paigal */
+}
+        header { background-color: var(--primary); color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { margin: 0; font-size: 1.5rem; }
+        nav a { color: white; text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+        nav a:hover, nav a.active { color: var(--light); }
+        .container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        form { display: flex; flex-direction: column; gap: 1rem; }
+        input, textarea { padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px; }
+        button { background-color: var(--primary); color: white; border: none; padding: 0.8rem; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { opacity: 0.9; }
+        footer { text-align: center; padding: 1.5rem; background: var(--primary); color: white; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+    <h1 style="display: flex; align-items: center; gap: 10px;">
+        <!-- LOGO VASAKUL POOL -->
+        <img src="imaginaarnelogo.jpg" alt="Aasta Ait Logo" style="height: 40px; width: auto;">
+        <!-- TEKST PAREMAL POOL -->
+        <span>AASTA AIT</span>
+    </h1>
+    <nav>
+        <a href="index.html">Avaleht</a>
+        <a href="tooted.html">Tooted</a>
+        <a href="meist.html">Meist</a>
+        <a href="blogi.html">Blogi</a>
+        <a href="kontakt.html" class="active">Kontakt</a>
+    </nav>
+</header>
+
+    <main class="container">
+        <h2>Võta meiega ühendust!</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Kontaktandmed</h3>
+                <p><strong>Aadress:</strong> Nõlva, Vahastu küla, 79303 Rapla vald, Rapla maakond</p>
+                <p><strong>Telefon:</strong> +372 xxxx xxxx</p>
+                <p><strong>E-post:</strong> aastaait@gmail.com</p>
+            </div>
+
+            <div class="card">
+                <h3>Saada meile sõnum</h3>
+                <form id="contactForm">
+                    <input type="text" placeholder="Sinu nimi" required>
+                    <input type="email" placeholder="Sinu e-post" required>
+                    <textarea rows="4" placeholder="Sinu sõnum..." required></textarea>
+                    <button type="submit">Saada</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Aasta ait &copy 2026</</p>
+    </footer>
+
+</body>
+</html>
